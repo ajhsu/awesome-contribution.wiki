@@ -1,0 +1,1 @@
+* [Microsoft/vscode](https://github.com/Microsoft/vscode/wiki/How-to-Contribute)
