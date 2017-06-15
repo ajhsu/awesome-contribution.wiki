@@ -2,6 +2,7 @@
 
 #### [facebook/react](https://github.com/facebook/react)
 * [Contributing Guide](https://github.com/facebook/react#contributing)
+* [Issues for beginners](https://github.com/facebook/react/issues?q=is%3Aopen+is%3Aissue+label%3A%22Difficulty%3A+beginner%22)
 
 #### [Microsoft/vscode](https://github.com/Microsoft/vscode)
 * [Contributing Guide](https://github.com/Microsoft/vscode/wiki/How-to-Contribute)
